@@ -22,7 +22,3 @@ gorkem_hicyilmaz_portfolio/
 - Sabit **kırmızı-siyah** retro piksel tema.
 - Geniş PC ekranlarında (1580px+) sol kenarda **Pixel Climb** ve sağ kenarda **SnakeRush** canlı mini demoları (mağaza/satın alım kapalı, altta **Oyuna Git** butonlu).
 - Ekran daraldığında veya mobil görünümde oyun panelleri otomatik olarak gizlenir; sadece portföy ve CV gösterilir.
-
-## Yayınlama (GitHub Pages)
-1. Klasör içindeki tüm dosya ve alt klasörleri GitHub reponuza yükleyin.
-2. **Settings → Pages → Branch: main** seçeneğini aktif edin.
