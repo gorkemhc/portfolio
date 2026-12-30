@@ -2,6 +2,8 @@
 
 Kırmızı-siyah retro piksel sanat temalı, klasik klasör yapısına sahip kişisel portföy, özgeçmiş ve mini oyun demolara sahip web sitesi.
 
+https://gorkemhc.github.io/portfolio/
+
 ## Klasör Yapısı
 ```text
 gorkem_hicyilmaz_portfolio/
