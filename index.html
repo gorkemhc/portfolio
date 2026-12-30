@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Görkem Hiçyılmaz | Portföy & CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+</head>
+<body>
+  <!-- Atmospheric Pixel City Background -->
+  <div class="city-backdrop" aria-hidden="true">
+    <svg class="skyline-svg" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
+      <!-- Distant city silhouettes -->
+      <path fill="var(--city-far)" d="M0,260 L0,170 L45,170 L45,130 L95,130 L95,180 L150,180 L150,95 L180,95 L180,75 L205,75 L205,95 L230,95 L230,155 L290,155 L290,120 L350,120 L350,185 L430,185 L430,145 L490,145 L490,110 L545,110 L545,165 L620,165 L620,130 L690,130 L690,180 L760,180 L760,125 L830,125 L830,165 L905,165 L905,105 L960,105 L960,150 L1020,150 L1020,85 L1075,85 L1075,140 L1140,140 L1140,175 L1210,175 L1210,115 L1280,115 L1280,160 L1350,160 L1350,125 L1440,125 L1440,260 Z"/>
+      <!-- Near city silhouettes -->
+      <path fill="var(--city-near)" d="M0,260 L0,195 L60,195 L60,155 L110,155 L110,205 L185,205 L185,175 L260,175 L260,210 L360,210 L360,165 L415,165 L415,215 L520,215 L520,185 L605,185 L605,220 L735,220 L735,170 L810,170 L810,210 L925,210 L925,180 L995,180 L995,215 L1095,215 L1095,150 L1130,150 L1130,128 L1165,128 L1165,150 L1195,150 L1195,200 L1275,200 L1275,140 L1335,140 L1335,185 L1395,185 L1395,160 L1440,160 L1440,260 Z"/>
+      <!-- Warm window dots -->
+      <g fill="var(--accent)" opacity="0.55">
+        <rect x="165" y="112" width="6" height="8" />
+        <rect x="180" y="112" width="6" height="8" />
+        <rect x="195" y="130" width="6" height="8" />
+        <rect x="1115" y="165" width="7" height="9" />
+        <rect x="1132" y="165" width="7" height="9" />
+        <rect x="1149" y="165" width="7" height="9" />
+        <rect x="1115" y="185" width="7" height="9" />
+        <rect x="1149" y="185" width="7" height="9" />
+        <rect x="1295" y="158" width="6" height="8" />
+        <rect x="1312" y="176" width="6" height="8" />
+        <rect x="76" y="172" width="5" height="7" />
+        <rect x="90" y="188" width="5" height="7" />
+        <rect x="378" y="182" width="6" height="8" />
+        <rect x="394" y="182" width="6" height="8" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" id="brandBtn" aria-label="Ana Sayfa">GH</button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Site Menüsü">
+        <button type="button" class="nav-btn active" data-tab="home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>
+          Home
+        </button>
+        <button type="button" class="nav-btn" data-tab="projects">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h7l2 2h9v10H3z"/></svg>
+          Projects
+        </button>
+        <button type="button" class="nav-btn" data-tab="skills">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/></svg>
+          Skills
+        </button>
+        <button type="button" class="nav-btn" data-tab="cv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6v20h12V8z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg>
+          CV
+        </button>
+        <button type="button" class="nav-btn" data-tab="about">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+          About
+        </button>
+        <button type="button" class="nav-btn" data-tab="contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="m3 7 9 6 9-6"/></svg>
+          Contact
+        </button>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç/Kapat">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M3 12h18M3 18h18"/>
+          </svg>
+        </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace with Wide-PC Live Mini Game Wings -->
+  <div class="arcade-layout">
+    <!-- LEFT WING: Pixel Climb Mini Demo -->
+    <aside class="arcade-wing arcade-left" aria-label="Pixel Climb Mini Demo">
+      <div class="pixel-box demo-panel" id="climbPanel">
+        <div class="demo-head">
+          <span class="demo-title">PIXEL CLIMB</span>
+          <span class="demo-badge">DEMO</span>
+        </div>
+        <div class="demo-stats">
+          <span>Skor: <strong id="climbScore">0</strong></span>
+          <span>Rekor: <strong id="climbBest">0</strong></span>
+        </div>
+        <div class="demo-canvas-wrap">
+          <canvas id="climbCanvas" class="demo-canvas" width="180" height="360" aria-label="Pixel Climb oyun alanı"></canvas>
+          <div class="demo-overlay" id="climbOverlay">
+            <div class="demo-overlay-title" id="climbOverlayTitle">PIXEL CLIMB</div>
+            <div class="demo-overlay-sub" id="climbOverlaySub">A/D ile yürü, W veya Boşluk ile zıpla!</div>
+            <button type="button" class="pixel-btn primary" id="climbStartBtn" style="padding:8px 16px; font-size:13px;">Başlat</button>
+          </div>
+        </div>
+        <a class="pixel-btn primary demo-cta" href="https://github.com/gorkemhc/pixelclimb-mobile" target="_blank" rel="noopener noreferrer">Oyuna Git</a>
+      </div>
+    </aside>
+
+    <div class="shell">
+    <!-- Left Profile Sidebar -->
+    <aside class="sidebar">
+      <div class="pixel-box profile-card">
+        <div class="avatar-frame">
+          <img src="assets/img/avatar.jpg" alt="Görkem Hiçyılmaz piksel sanat portre" />
+        </div>
+        <div style="width:100%;">
+          <h1 class="profile-name">Görkem Hiçyılmaz</h1>
+          <div class="profile-role">Bilgisayar Programcılığı Mezunu</div>
+          <div class="profile-divider"></div>
+          <div class="profile-links">
+            <div class="profile-link-row" style="cursor:default;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Mamak, Ankara</span>
+            </div>
+            <button type="button" class="profile-link-row" id="copyEmailSide" title="E-postayı kopyala">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="m3 7 9 6 9-6"/></svg>
+              <span>gorkemhcylmz0@gmail.com</span>
+            </button>
+            <button type="button" class="profile-link-row" id="copyPhoneSide" title="Telefonu kopyala">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.36 1.6.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c1.21.34 2 .58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+90 537 472 47 29</span>
+            </button>
+            <a class="profile-link-row" href="https://github.com/gorkemhc" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>github.com/gorkemhc</span>
+            </a>
+            <a class="profile-link-row" href="https://linkedin.com/in/gorkemhicyilmaz" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>linkedin.com/in/gorkemhicyilmaz</span>
+            </a>
+          </div>
+        </div>
+        <div class="profile-quote">"Code. Create. Explore."</div>
+      </div>
+
+      <!-- Pixel Cat Status Widget -->
+      <div class="pixel-box cozy-widget">
+        <svg viewBox="0 0 24 18" shape-rendering="crispEdges" aria-hidden="true">
+          <rect width="24" height="18" fill="#1b090d"/>
+          <rect x="2" y="2" width="20" height="10" fill="#5b1720"/>
+          <rect x="4" y="5" width="4" height="7" fill="#2a0a10"/>
+          <rect x="11" y="4" width="5" height="8" fill="#1c060a"/>
+          <rect x="18" y="6" width="3" height="6" fill="#2a0a10"/>
+          <rect x="13" y="6" width="1" height="1" fill="#ff4d4d"/>
+          <rect x="0" y="12" width="24" height="6" fill="#2b1214"/>
+          <!-- tiny black pixel cat -->
+          <rect x="8" y="10" width="5" height="4" fill="#090405"/>
+          <rect x="8" y="8" width="1" height="2" fill="#090405"/>
+          <rect x="12" y="8" width="1" height="2" fill="#090405"/>
+          <rect x="9" y="11" width="1" height="1" fill="#ff4d4d"/>
+          <rect x="11" y="11" width="1" height="1" fill="#ff4d4d"/>
+          <rect x="13" y="12" width="4" height="3" fill="#090405"/>
+          <rect x="17" y="11" width="1" height="3" fill="#090405"/>
+          <!-- tiny plant -->
+          <rect x="2" y="11" width="3" height="3" fill="#6e2226"/>
+          <rect x="3" y="9" width="1" height="2" fill="#3a6b35"/>
+          <rect x="2" y="8" width="1" height="1" fill="#4f8c48"/>
+          <rect x="4" y="8" width="1" height="1" fill="#4f8c48"/>
+        </svg>
+        <div class="cozy-text">
+          <div class="cozy-status"><span class="status-dot"></span> Aktif • Ankara</div>
+          <div>Teknosa IT &amp; Kişisel Yazılım Projeleri</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-area">
+      <!-- HOME TAB -->
+      <section class="page-view active" id="tab-home">
+        <div class="section-header">
+          <div class="section-title-group">
+            <h2 class="section-title"><span class="section-chevron">&gt;</span> Ana Sayfa <span class="section-slash">/ Home</span></h2>
+            <p class="section-sub">Kişisel portföyüm, projelerim ve teknik geçmişim.</p>
+          </div>
+        </div>
+
+        <div class="pixel-box hero-card">
+         
+          <h3 class="hero-title">Merhaba, ben <span>Görkem Hiçyılmaz</span>.</h3>
+          <p class="hero-desc">
+            Bilgisayar donanımı ve yazılım geliştirme alanlarında 5 yılı aşkın deneyime sahip bir Bilgisayar Programcılığı mezunuyum. Web geliştirme, oyun/uygulama tasarımı, yapay zekâ araçları ve sistem optimizasyonu odağında üretiyorum.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="pixel-btn primary" data-go-tab="projects">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h7l2 2h9v10H3z"/></svg>
+              Projeleri İncele
+            </button>
+            <button type="button" class="pixel-btn" data-go-tab="cv">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6v20h12V8z"/><path d="M14 2v6h6"/></svg>
+              Özgeçmişimi Gör
+            </button>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="pixel-box stat-card">
+            <div class="stat-num">5+</div>
+            <div class="stat-label">Yıl Deneyim</div>
+          </div>
+          <div class="pixel-box stat-card">
+            <div class="stat-num">4</div>
+            <div class="stat-label">Aktif Proje</div>
+          </div>
+          <div class="pixel-box stat-card">
+            <div class="stat-num">6</div>
+            <div class="stat-label">BTK Sertifikası</div>
+          </div>
+          <div class="pixel-box stat-card">
+            <div class="stat-num">2026</div>
+            <div class="stat-label">Mezuniyet Yılı</div>
+          </div>
+        </div>
+
+        <div class="pixel-box card">
+          <div class="card-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Öne Çıkan Projeler
+          </div>
+          <div class="projects-grid" id="featuredProjects"></div>
+        </div>
+      </section>
+
+      <!-- CV TAB (Default Active - mirrors reference screenshot!) -->
+      <section class="page-view" id="tab-cv">
+        <div class="section-header">
+          <div class="section-title-group">
+            <h2 class="section-title"><span class="section-chevron">&gt;</span> Özgeçmişim <span class="section-slash">/ CV</span></h2>
+            <p class="section-sub">Hakkımda daha fazla bilgi edinmek ister misin?</p>
+          </div>
+          <button type="button" class="pixel-btn" id="downloadCvBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4H3v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            CV'yi İndir
+          </button>
+        </div>
+
+        <!-- Row 1: Kişisel Bilgiler + Hakkımda -->
+        <div class="grid-2-wide">
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              Kişisel Bilgiler
+            </div>
+            <div class="info-list">
+              <div class="info-row"><span class="info-label">Ad Soyad</span><span class="info-colon">:</span><span class="info-val">Görkem Hiçyılmaz</span></div>
+              <div class="info-row"><span class="info-label">Ünvan</span><span class="info-colon">:</span><span class="info-val">Bilgisayar Programcılığı Mezunu</span></div>
+              <div class="info-row"><span class="info-label">Konum</span><span class="info-colon">:</span><span class="info-val">Mamak, Ankara</span></div>
+              <div class="info-row"><span class="info-label">E-posta</span><span class="info-colon">:</span><span class="info-val">gorkemhcylmz0@gmail.com</span></div>
+              <div class="info-row"><span class="info-label">Telefon</span><span class="info-colon">:</span><span class="info-val">+90 537 472 47 29</span></div>
+            </div>
+          </div>
+
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Hakkımda
+            </div>
+            <div class="about-split">
+              <p>
+                Bilgisayar donanımı ve yazılım geliştirme alanlarında 5 yılı aşkın süredir kendimi geliştiriyorum. 16.11.2026 tarihinde Kırşehir Ahi Evran Üniversitesi Bilgisayar Programcılığı bölümünden mezun oldum. Lise stajımı TPAO'da, üniversite stajımı özel bir şirkette web tasarımcı olarak tamamladım.
+              </p>
+              <!-- Pixel Laptop SVG -->
+              <svg class="pixel-deco" viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="11" fill="#180d10" stroke="#a32b31" stroke-width="1"/>
+                <rect x="5" y="5" width="14" height="9" fill="#0d0608"/>
+                <path d="M9 8l-2 1.5L9 11M15 8l2 1.5L15 11M13 7l-2 5" stroke="#ff4d4d" stroke-width="1.2" fill="none"/>
+                <rect x="2" y="15" width="20" height="3" fill="#4f393c" stroke="#000" stroke-width="0.6"/>
+                <rect x="9" y="16" width="6" height="1" fill="#a32b31"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Deneyim + Eğitim -->
+        <div class="grid-2-wide">
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14"/><path d="M16 7V4H8v3"/></svg>
+              Deneyim
+            </div>
+            <div class="timeline">
+              <div class="tl-item">
+                <div class="tl-date">Ekim 2026 – Devam Ediyor</div>
+                <div class="tl-title">Teknosa Mağaza – Satış Danışmanı</div>
+                <div class="tl-sub">Bilgi Teknolojileri / IT Departmanı</div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-date">Temmuz 2025 – Eylül 2025</div>
+                <div class="tl-title">Netlog Logistics – Depo Elemanı</div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-date">Eylül 2022 – Haziran 2023</div>
+                <div class="tl-title">Türkiye Petrolleri (TPAO) – Stajyer Teknisyen</div>
+                <div class="tl-sub">Ankara • Kurumsal BT altyapısı, yazılım geliştirme, sistem desteği ve ekip koordinasyonu</div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-date">Temmuz 2022 – Eylül 2022</div>
+                <div class="tl-title">Aras Kargo Ankara Bölge Müdürlüğü – Depo Elemanı</div>
+              </div>
+              <div class="tl-item">
+                <div class="tl-date">Haziran 2019 – Temmuz 2021</div>
+                <div class="tl-title">Bağımsız Teknik Destek Elemanı – Bilgisayar Teknikeri</div>
+                <div class="tl-sub">Donanım, arıza tespiti, bakım/onarım ve sistem optimizasyonu</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+              Eğitim
+            </div>
+            <div class="about-split">
+              <div class="timeline" style="flex:1;">
+                <div class="tl-item">
+                  <div class="tl-date">Eylül 2024 – Kasım 2026</div>
+                  <div class="tl-title">Kırşehir Ahi Evran Üniversitesi</div>
+                  <div class="tl-sub">Teknik Bilimler Meslek Yüksekokulu • Bilgisayar Programcılığı (Ön Lisans)</div>
+                </div>
+                <div class="tl-item">
+                  <div class="tl-date">Mezuniyet: Haziran 2023</div>
+                  <div class="tl-title">Fatma Yaşar Önen Meslek Lisesi</div>
+                  <div class="tl-sub">Bilişim Teknolojileri (Lise)</div>
+                </div>
+              </div>
+              <!-- Pixel Diploma SVG -->
+              <svg class="pixel-deco" viewBox="0 0 24 24" shape-rendering="crispEdges" aria-hidden="true">
+                <polygon points="4,15 16,5 20,9 8,19" fill="#e6d3be" stroke="#000" stroke-width="0.8"/>
+                <polygon points="9,10 13,14 15,12 11,8" fill="#e03131" stroke="#000" stroke-width="0.6"/>
+                <rect x="11" y="13" width="2" height="5" fill="#e03131" stroke="#000" stroke-width="0.5"/>
+                <rect x="13" y="13" width="2" height="4" fill="#a32b31" stroke="#000" stroke-width="0.5"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: Yetenekler + Diller -->
+        <div class="grid-2-wide">
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              Yetenekler
+            </div>
+            <div class="skill-bars" id="cvSkillBars"></div>
+          </div>
+
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              Diller
+            </div>
+            <div class="skill-bars">
+              <div class="skill-bar-row">
+                <span class="skill-name">Türkçe</span>
+                <div class="bar-track"><div class="bar-fill" data-width="100"></div></div>
+                <span class="skill-level-text">Ana Dil</span>
+              </div>
+              <div class="skill-bar-row">
+                <span class="skill-name">İngilizce</span>
+                <div class="bar-track"><div class="bar-fill" data-width="60"></div></div>
+                <span class="skill-level-text">Orta</span>
+              </div>
+            </div>
+            <div class="motto-box">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span>"Sürekli öğrenen, üreten ve gelişen bir geliştirici."</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 4: Sertifikalar -->
+        <div class="pixel-box card">
+          <div class="card-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            Sertifikalar
+          </div>
+          <div class="cert-grid" id="cvCertGrid"></div>
+        </div>
+      </section>
+
+      <!-- PROJECTS TAB -->
+      <section class="page-view" id="tab-projects">
+        <div class="section-header">
+          <div class="section-title-group">
+            <h2 class="section-title"><span class="section-chevron">&gt;</span> Projelerim <span class="section-slash">/ Projects</span></h2>
+            <p class="section-sub">Geliştirdiğim açık kaynak web, oyun ve yapay zekâ projeleri.</p>
+          </div>
+        </div>
+
+        <div class="filter-row" id="projectFilters">
+          <button type="button" class="filter-btn active" data-filter="Tümü">Tümü</button>
+          <button type="button" class="filter-btn" data-filter="Oyun">Oyun</button>
+          <button type="button" class="filter-btn" data-filter="Araç">Araç</button>
+          <button type="button" class="filter-btn" data-filter="Yapay Zekâ">Yapay Zekâ</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </section>
+
+      <!-- SKILLS TAB -->
+      <section class="page-view" id="tab-skills">
+        <div class="section-header">
+          <div class="section-title-group">
+            <h2 class="section-title"><span class="section-chevron">&gt;</span> Yetenekler <span class="section-slash">/ Skills</span></h2>
+            <p class="section-sub">Yazılım, veritabanı, tasarım ve donanım alanlarındaki yetkinliklerim.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Yazılım
+            </div>
+            <div class="chip-grid">
+              <span class="skill-chip">HTML</span>
+              <span class="skill-chip">CSS</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">C#</span>
+              <span class="skill-chip">PHP</span>
+            </div>
+          </div>
+
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              Veritabanı
+            </div>
+            <div class="chip-grid">
+              <span class="skill-chip">MySQL</span>
+              <span class="skill-chip">SQL</span>
+              <span class="skill-chip">Veritabanı Yönetimi</span>
+            </div>
+          </div>
+
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+              Tasarım
+            </div>
+            <div class="chip-grid">
+              <span class="skill-chip">Adobe Premiere Pro (İleri)</span>
+              <span class="skill-chip">Adobe Illustrator (Orta-İleri)</span>
+              <span class="skill-chip">Adobe Photoshop (Orta)</span>
+              <span class="skill-chip">Adobe After Effects</span>
+            </div>
+          </div>
+
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+              Donanım / BT
+            </div>
+            <div class="chip-grid">
+              <span class="skill-chip">Arıza Tespit</span>
+              <span class="skill-chip">Bakım Onarım</span>
+              <span class="skill-chip">Bilgisayar Tamiri</span>
+              <span class="skill-chip">Sistem Optimizasyonu</span>
+              <span class="skill-chip">Teknik Destek</span>
+              <span class="skill-chip">Elektrik / Elektronik</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pixel-box card">
+          <div class="card-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            BTK Akademi Sertifikaları
+          </div>
+          <div class="cert-grid" id="skillsCertGrid"></div>
+        </div>
+      </section>
+
+      <!-- ABOUT TAB -->
+      <section class="page-view" id="tab-about">
+        <div class="section-header">
+          <div class="section-title-group">
+            <h2 class="section-title"><span class="section-chevron">&gt;</span> Hakkımda <span class="section-slash">/ About</span></h2>
+            <p class="section-sub">Geçmişim, hedeflerim ve ilgi alanlarım.</p>
+          </div>
+        </div>
+
+        <div class="pixel-box card">
+          <div class="card-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Ben Kimim?
+          </div>
+          <p style="font-family: var(--font-body); font-size: 14px; color: var(--text-soft); line-height: 1.75;">
+            Bilgisayar donanımı ve yazılım geliştirme alanlarında 5 yılı aşkın süredir devam eden tutkulu bir gelişim sürecine sahibim. 16.11.2026 tarihinde Kırşehir Ahi Evran Üniversitesi Teknik Bilimler Meslek Yüksekokulu Bilgisayar Programcılığı bölümünden mezun oldum; lise stajımı Türkiye Petrolleri AO (TPAO) bünyesinde, üniversite stajımı ise özel bir şirkette web tasarımcı olarak tamamladım ve çeşitli teknik projelerle donanım ve yazılım süreçlerini birleştiren hibrit bir yetkinlik kazandım.
+          </p>
+          <p style="font-family: var(--font-body); font-size: 14px; color: var(--text-soft); line-height: 1.75; margin-top: 12px;">
+            Teknik yetkinliklerim arasında C#, Java, JavaScript, PHP, HTML, CSS ve MySQL dilleri ile veritabanı yönetimi yer almakta; ayrıca sistem optimizasyonu, donanım arıza tespiti ve teknik destek konularında derinlemesine pratik deneyime sahibim. Tasarım süreçlerinde ise Adobe Premiere Pro (ileri düzey), Adobe Illustrator (orta-ileri düzey), Adobe Photoshop (orta düzey) ve Adobe After Effects programlarını aktif olarak kullanarak görsel içerik üretiminde bütüncül bir yaklaşıma sahibim.
+          </p>
+        </div>
+
+        <div class="pixel-box card">
+          <div class="card-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            Hobi ve İlgi Alanları
+          </div>
+          <p style="font-family: var(--font-body); font-size: 14px; color: var(--text-soft); line-height: 1.75;">
+            Bilgisayar yazılımı ile hobi olarak ilgileniyorum. Aynı zamanda bilgisayar bakım ve onarımı da ilgi alanlarım arasında yer alıyor. Günlük hayatımda düzenli olarak spor yapıyorum; fiziksel aktiviteyi hem motivasyon hem de disiplin açısından önemli buluyorum. Boş zamanlarımda işimle ilgili konularda araştırmalar yapmayı, kendimi geliştirmeyi ve yeni şeyler öğrenmeyi severim.
+          </p>
+        </div>
+      </section>
+
+      <!-- CONTACT TAB -->
+      <section class="page-view" id="tab-contact">
+        <div class="section-header">
+          <div class="section-title-group">
+            <h2 class="section-title"><span class="section-chevron">&gt;</span> İletişim <span class="section-slash">/ Contact</span></h2>
+            <p class="section-sub">İş birlikleri, projeler veya soruların için bana ulaşabilirsin.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Mesaj Gönder
+            </div>
+            <form id="contactForm">
+              <div class="form-group">
+                <label class="form-label" for="senderName">Ad Soyad</label>
+                <input class="form-input" id="senderName" type="text" placeholder="Adınız" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="senderEmail">E-posta</label>
+                <input class="form-input" id="senderEmail" type="email" placeholder="ornek@mail.com" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="senderMsg">Mesaj</label>
+                <textarea class="form-textarea" id="senderMsg" placeholder="Mesajınızı buraya yazın..." required></textarea>
+              </div>
+              <button type="submit" class="pixel-btn primary" style="width:100%; justify-content:center;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Mesaj Taslağı Oluştur
+              </button>
+            </form>
+          </div>
+
+          <div class="pixel-box card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="m3 7 9 6 9-6"/></svg>
+              Doğrudan Bağlantılar
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-info">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14"/><path d="m3 7 9 6 9-6"/></svg>
+                <div>
+                  <div class="contact-item-label">E-posta</div>
+                  <div class="contact-item-value">gorkemhcylmz0@gmail.com</div>
+                </div>
+              </div>
+              <button type="button" class="filter-btn" data-copy="gorkemhcylmz0@gmail.com">Kopyala</button>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-info">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.36 1.6.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c1.21.34 2 .58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <div class="contact-item-label">Telefon</div>
+                  <div class="contact-item-value">+90 537 472 47 29</div>
+                </div>
+              </div>
+              <button type="button" class="filter-btn" data-copy="+90 537 472 47 29">Kopyala</button>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-info">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                <div>
+                  <div class="contact-item-label">GitHub</div>
+                  <div class="contact-item-value">github.com/gorkemhc</div>
+                </div>
+              </div>
+              <a class="filter-btn" href="https://github.com/gorkemhc" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Aç</a>
+            </div>
+
+            <div class="contact-item" style="margin-bottom:0;">
+              <div class="contact-item-info">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                <div>
+                  <div class="contact-item-label">LinkedIn</div>
+                  <div class="contact-item-value">linkedin.com/in/gorkemhicyilmaz</div>
+                </div>
+              </div>
+              <a class="filter-btn" href="https://linkedin.com/in/gorkemhicyilmaz" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">Aç</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+    <!-- RIGHT WING: SnakeRush Mini Demo -->
+    <aside class="arcade-wing arcade-right" aria-label="SnakeRush Mini Demo">
+      <div class="pixel-box demo-panel" id="snakePanel">
+        <div class="demo-head">
+          <span class="demo-title">SNAKERUSH</span>
+          <span class="demo-badge">DEMO</span>
+        </div>
+        <div class="demo-stats">
+          <span>Skor: <strong id="snakeScore">0</strong></span>
+          <span>Rekor: <strong id="snakeBest">0</strong></span>
+        </div>
+        <div class="demo-canvas-wrap">
+          <canvas id="snakeCanvas" class="demo-canvas" width="180" height="360" aria-label="SnakeRush oyun alanı"></canvas>
+          <div class="demo-overlay" id="snakeOverlay">
+            <div class="demo-overlay-title" id="snakeOverlayTitle">SNAKERUSH</div>
+            <div class="demo-overlay-sub" id="snakeOverlaySub">Duvarlardan geçer! WASD / Ok tuşlarıyla oyna.</div>
+            <button type="button" class="pixel-btn primary" id="snakeStartBtn" style="padding:8px 16px; font-size:13px;">Başlat</button>
+          </div>
+        </div>
+        <a class="pixel-btn primary demo-cta" href="https://github.com/gorkemhc/SnakeRush" target="_blank" rel="noopener noreferrer">Oyuna Git</a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="pixel-box modal-box">
+      <div class="modal-head">
+        <div>
+          <h3 class="project-title" id="modalTitle"></h3>
+          <div style="font-size:12px; color:var(--accent-bright); margin-top:2px;" id="modalMeta"></div>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Kapat">×</button>
+      </div>
+      <p id="modalDesc" style="font-family:var(--font-body); font-size:14px; color:var(--text-soft); line-height:1.65; margin-bottom:14px;"></p>
+      <div class="tag-row" id="modalTags" style="margin-bottom:18px;"></div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a id="modalLink" href="https://github.com/gorkemhc" target="_blank" rel="noopener noreferrer" class="pixel-btn primary">GitHub'da Gör</a>
+        <button type="button" class="pixel-btn" id="modalCloseBtn">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/main.js"></script>
+  <script src="assets/js/games.js"></script>
+</body>
+</html>
